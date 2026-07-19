@@ -1,0 +1,10 @@
+# Comparison Table
+
+Scoring scale: 1 (poor) – 10 (excellent) for each criterion, except Hallucinations where 10 = zero hallucinations detected and lower scores mean more fabricated/unsupported content.
+
+| Model | Summary Quality | Accuracy | Conciseness | Hallucinations | Overall Score |
+|---|---|---|---|---|---|
+| **Claude** | 9 — Clean three-section structure, natural plain-language phrasing, good balance of specificity and readability | 10 — Every claim traces directly to the document (repair mechanism, blood disorders, drought/disease-resistant crops, off-target effects, somatic/germline distinction, embryo controversy) | 9 — Comfortably within the 120–160 word range, no filler | 10 — No outside facts added. Deliberately paraphrased "Casgevy" as "one CRISPR-based therapy" rather than naming it — safe, but slightly less informative than naming it | **9.5/10** |
+| **GPT** | 9 — Exactly matches the requested section structure, precise and professional tone, tightest prose of the four | 10 — All claims accurate (Cas9/guide RNA mechanism, sickle cell/beta thalassemia, cancers, eye diseases, crops, base/prime editing) | 9.5 — Most efficient use of words per idea; no wasted phrasing | 10 — No outside facts added | **9.6/10** |
+| **Llama (via Groq)** | 7 — Accurate but noticeably thinner; omits the repair-mechanism detail, the lab-research application, the newer base/prime editing techniques, and the 2018 embryo controversy entirely | 10 — Everything it does state is accurate and traceable to the source | 7.5 — Runs short of the 120–160 word requirement (~110 words); reads more like a rough outline than a full summary | 10 — No outside facts added | **8.6/10** |
+| **Mistral** | 9.5 — Well-structured, and the most information-dense of the four without feeling crowded | 10 — All claims accurate, including the specific therapy name "Casgevy" and "UK and US," both of which are explicitly stated in the source document | 9 — Efficient; packs in more verifiable detail per sentence than the others | 10 — No outside facts added — "Casgevy" and "UK/US" are directly sourced, not invented | **9.6/10** |
