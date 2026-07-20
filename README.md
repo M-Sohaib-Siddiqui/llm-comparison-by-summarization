@@ -13,7 +13,7 @@ See `prompt.md`. Structured prompt requiring: fixed word count, three labeled se
 - [x] Claude — summary generated, see `summaries/claude.md`
 - [x] GPT (ChatGPT) — see `summaries/gpt.md`
 - [x] Llama (via Groq) — see `summaries/llama-groq.md`
-- [x] Mistral — see `summaries/mistral.md`
+- [x] Mistral — see `summaries/vibe-mistral.md`
 
 ## Tokenization Comparison
 This ties back to the "how LLMs work" concept from the assignment — models don't read raw text, they read *tokens*, and different providers use different tokenizers, so the same text produces a different token count (and a different cost) on each one.
